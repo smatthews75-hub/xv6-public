@@ -1,0 +1,75 @@
+$ uastest 1 11 1
+uastest 1 11 1
+UAS t=1 INFO tulis lalu baca 8 blok
+UAS t=1 PASS
+UAS t=1 END
+$ 
+[status: ok]
+
+$ uastest 2 11 1
+uastest 2 11 1
+UAS t=2 INFO tulis lalu baca 100 blok
+UAS t=2 PASS
+UAS t=2 END
+$ 
+[status: ok]
+
+$ uastest 3 11 1
+uastest 3 11 1
+UAS t=3 INFO tulis lalu baca 398 blok
+UAS t=3 PASS
+UAS t=3 END
+$ 
+[status: ok]
+
+$ uastest 4 11 1
+uastest 4 11 1
+UAS t=4 INFO tulis lalu baca 2000 blok
+UAS t=4 INFO 1000 blok tertulis
+UAS t=4 INFO 1000 blok terbaca
+UAS t=4 PASS
+UAS t=4 END
+$ 
+[status: ok]
+
+$ uastest 5 11 1
+uastest 5 11 1
+UAS t=5 INFO MAXFILE varian ini = 16523 blok
+UAS t=5 INFO 2000 blok tertulis
+UAS t=5 INFO 4000 blok tertulis
+UAS t=5 INFO 6000 blok tertulis
+UAS t=5 INFO 8000 blok tertulis
+UAS t=5 INFO 10000 blok tertulis
+UAS t=5 INFO 12000 blok tertulis
+UAS t=5 INFO 14000 blok tertulis
+UAS t=5 INFO 16000 blok tertulis
+UAS t=5 INFO write pertama yang ditolak: bagian 16523
+UAS t=5 PASS
+UAS t=5 END
+$ 
+[status: ok]
+
+$ uastest 6 11 1
+uastest 6 11 1
+UAS t=6 INFO 1000 blok tertulis
+UAS t=6 INFO 2000 blok tertulis
+UAS t=6 INFO file 3000 blok dibuat lalu dihapus
+UAS t=6 END
+$ 
+[status: ok]
+
+[test 6] blok terpakai sebelum 852, sesudah 852, selisih 0
+
+$ uastest 7w 11 1
+uastest 7w 11 1
+UAS t=7w INFO 600 blok tertulis, siap reboot
+UAS t=7w END
+$ 
+[status: ok]
+
+$ uastest 7v 11 1
+uastest 7v 11 1
+UAS t=7v PASS
+UAS t=7v END
+$ 
+[status: ok]
